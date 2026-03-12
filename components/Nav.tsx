@@ -19,12 +19,21 @@ export default function Nav() {
         scrolled ? "shadow-[0_8px_30px_rgba(0,0,0,0.5)]" : ""
       }`}
     >
-      <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
-        <Link href="#" className="font-cinzel text-xl tracking-[0.2em] text-[var(--ev-gold)]">
+      <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-2 px-4 py-3 sm:px-6 lg:px-8">
+        <Link href="/" className="shrink-0 font-cinzel text-xl tracking-[0.2em] text-[var(--ev-gold)]">
           EVETERO
         </Link>
-        <div className="flex items-center gap-3 sm:gap-4">
-          <a href="#community" className="text-sm text-white/85 transition hover:text-white">
+        <div className="flex flex-wrap items-center justify-end gap-x-3 gap-y-1 sm:gap-x-4">
+          <Link href="/heroes" className="text-sm text-white/75 transition hover:text-white">
+            Heroes
+          </Link>
+          <Link href="/press" className="text-sm text-white/75 transition hover:text-white">
+            Press
+          </Link>
+          <Link href="/kickstarter" className="text-sm text-white/75 transition hover:text-white">
+            Kickstarter
+          </Link>
+          <a href="#community" className="text-sm text-white/75 transition hover:text-white">
             Discord
           </a>
           <a
